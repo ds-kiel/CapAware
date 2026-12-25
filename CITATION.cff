@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite our paper."
+type: software
+title: "CapAware"
+authors:
+  - family-names: Denizer
+    given-names: Birkan
+  - family-names: Landsiedel
+    given-names: Olaf
+license: MIT
+repository-code: "https://github.com/ds-kiel/CapAware"
+preferred-citation:
+  type: conference-paper
+  title: "CapAware: Capacity-Aware Uplink Bandwidth Prediction for Cellular Networks"
+  authors:
+    - family-names: Denizer
+      given-names: Birkan
+    - family-names: Landsiedel
+      given-names: Olaf
+  collection-title: "2025 IEEE 50th Conference on Local Computer Networks (LCN)"
+  conference:
+    name: "2025 IEEE 50th Conference on Local Computer Networks (LCN)"
+  publisher:
+    name: "IEEE"
+  year: 2025
+  month: 10
+  start: 1
+  end: 9
+  doi: 10.1109/LCN65610.2025.11146351
